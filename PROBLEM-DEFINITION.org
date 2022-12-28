@@ -1,13 +1,11 @@
 
 
-*NEED STATEMENT*
+[[https://github.com/need statement][NEED STATEMENT]]
 
 As many people visit temple, they donate for the welfare of the temple. Hence there is a need for coin sorting machine to sort the coins.
 
 
 *1.1 Question and answer*
-
-
  |SLNO|QUESTIONS|ANSWERS|OBJECTIVE/FUNCTION/CONSTRAINT|
  |----|---------|-------|-----------------------------|
  |1|What should be the dimensions of the machine|Dimensions-1.5ftx1.5ftx1.5ft|Constraint|
