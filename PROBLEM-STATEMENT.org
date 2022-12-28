@@ -1,6 +1,4 @@
-**TEAM Number - H4**
 
-*1.PROBLEM STATEMENT*
 
 NEED STATEMENT
 As many people visit temple, they donate for the welfare of the temple. Hence there is a need for coin sorting machine to sort the coins.
