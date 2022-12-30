@@ -1,12 +1,12 @@
 
 *  *NEED STATEMENT*
 
-A hotel owner is having difficulty in sorting the coins and calculating the amount ,hence he requires a coin sorting machine.
+A hotel owner is facing difficulty in sorting the coins and calculating the amount ,hence he requires a coin sorting machine.
 
 ** *1.1 Question and answer*
 
   ***  Table 1: Question and answers
- |SLNO|QUESTIONS|ANSWERS|OBJECTIVE/FUNCTION/CONSTRAINT|
+ |SL.NO|QUESTIONS|ANSWERS|OBJECTIVE/FUNCTION/CONSTRAINT|
  |----|---------|-------|-----------------------------|
  |1|What should be the dimensions of the machine?|Dimensions-1.5ftx1.5ftx1.5ft|Constraint|
  |2|what type of material do you prefer?|It should be made out of acrylic sheets|constraint|
