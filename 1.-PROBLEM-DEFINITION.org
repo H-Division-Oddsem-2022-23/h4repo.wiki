@@ -19,7 +19,7 @@ As many people visit temple, they donate for the welfare of the temple. Hence th
  |8|how much can you afford for your machine?|my budget is around 4000rs.|constraint|
  |9|should it be user friendly |yes, it should be user friendly|objective|
 
-** 1.2basic survey and requirements*
+** 1.2basic survey and requirements
 
   *** Table 2: Observation from literature survey
 |SLNO|Observation from surveys|requirements|
@@ -30,7 +30,7 @@ As many people visit temple, they donate for the welfare of the temple. Hence th
 |4|cost|machine should be budget friendly|
 |5|identification|should display the no. of coins sorted|
 
-** 1.3 Identifying client's objectives*
+** 1.3 Identifying client's objectives
 
 /step 1: prepare a list of design objectives/
 
