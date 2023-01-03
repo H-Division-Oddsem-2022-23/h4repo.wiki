@@ -1,7 +1,7 @@
 
 *  *NEED STATEMENT*
 
-A hotel owner is facing difficulty in sorting the coins and calculating the amount ,hence he requires a coin sorting machine.
+A hotel owner is facing difficulty in sorting the coins and calculating the amount , therefore he needs a coin sorting machine.
 
 ** *1.1 Question and answer*
 
