@@ -52,7 +52,7 @@ Design a semiautomatic coin sorting machine, which will sort the coins accuratel
 |SLNO|Constraints|
 |----|-----------|
 |1|weight of the machine should be less|
-|2|Dimensions 1.5 cubic ft|
+|2|Dimensions of the machine should access 1.5 cubic ft|
 |3|It should be made with light weight material|
 |4|Cost of the machine should be 4000|
 
