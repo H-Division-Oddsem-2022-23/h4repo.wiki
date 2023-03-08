@@ -73,7 +73,7 @@ Design a semiautomatic coin sorting machine, which will sort the coins accuratel
 
 ** *Problem definiton version 1.3:-
 
-Design a semiautomatic coin sorting machine, which will sort the coins accurately, It should be convenient and portable. The weight of the machine should be minimum, Machine should not exceed the volume of 1.5 cubic feet, should be reasonable with the maximum expenditure of 4000rs.It should sort 3 different kinds of coins and should display the count and  total  amount of sorted coins.
+Design a semiautomatic coin sorting machine, which will sort the coins accurately, It should be convenient and portable. The weight of the machine should be minimum, Machine should not exceed the volume of 1.5 cubic feet, should be reasonable with the maximum expenditure of 4000rs.It should sort 3 different kinds of coins and should display the total  amount of sorted coins.
 
 
 
