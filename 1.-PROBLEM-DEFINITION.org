@@ -8,7 +8,7 @@ A hotel owner is facing difficulty in sorting the coins and calculating the amou
   ***  Table 1: Question and answers
  |SL.NO|QUESTIONS|ANSWERS|OBJECTIVE/FUNCTION/CONSTRAINT|
  |----|---------|-------|-----------------------------|
- |1|What should be the dimensions of the machine?|Dimensions-1ftx1ftx1ft|Constraint|
+ |1|What should be the dimensions of the machine?|Dimensions-1.5ftx1.5ftx1.5ft|Constraint|
  |2|what type of material do you prefer?|It should be made of light weight material|constraint|
  |3|machine should be fixed or portable?|I prefer portable|objective|
  |4|how many types of coins should it sort?|3 types-1rs, 2rs, 5rs |function|
