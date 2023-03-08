@@ -67,9 +67,9 @@ Design a semiautomatic coin sorting machine, which will sort the coins accuratel
          ###  table 5: Identified functions
 |SLNO|functions|
 |----|---------|
-|1|storing of 3 different types of coins |
+|1|sorting of 3 different types of coins |
 |2|sensing of 3 different types of coins|
-|3|sorting of 3 different types of coins |
+|3|storing of 3 different types of coins |
 
 ** *Problem definiton version 1.3:-
 
